@@ -1,16 +1,18 @@
 <div align="center">
 
+<img src="./assets/profile-banner-spectrum.svg" alt="Engineering in Motion — Md Monjurul Islam Shanto, Python and Django developer" width="100%">
+
 # Md Monjurul Islam Shanto
 
 **Software Developer · Python & Django · Backend Engineering**
 
-`Dhaka, Bangladesh` · `BCSE, IUBAT` · `Software Development Intern, IBIZN`
+![Dhaka, Bangladesh](https://img.shields.io/badge/Dhaka-Bangladesh-2563EB?style=flat-square&labelColor=172554) ![BCSE, IUBAT](https://img.shields.io/badge/BCSE-IUBAT-7C3AED?style=flat-square&labelColor=312E81) ![IBIZN](https://img.shields.io/badge/Software_Development_Intern-IBIZN-0F766E?style=flat-square&labelColor=134E4A)
 
 Building practical software with a focus on readable code, reliable workflows and thoughtful system design.
 
-<a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/"><img alt="Interactive portfolio" src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-62E6B5?style=for-the-badge&labelColor=141D27&logo=googlechrome&logoColor=white"></a>
+<a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/"><img alt="Interactive portfolio" src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-0D9488?style=for-the-badge&labelColor=141D27&logo=googlechrome&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/monjurulislam-shanto"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:mdmonjurulislamshanto7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-SAY_HELLO-334155?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="mailto:mdmonjurulislamshanto7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-SAY_HELLO-C2415C?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 [About](#about-me) · [Selected work](#selected-work) · [Tech stack](#technical-toolbox) · [Research](#research) · [Contact](#connect)
 
@@ -36,12 +38,12 @@ developer = {
 
 | Project | What it explores | Explore |
 | :--- | :--- | :--- |
-| **Dunder Mifflin WMS** | Team project covering warehouse inventory, order approval, procurement, shipping and role-based access. | [Team repository](https://github.com/Nabil-Siddiqui/dunder_mifflin_wms) |
-| **NexusWork** | Employee management system with staff records, task tracking, payroll and role-aware dashboards using ASP.NET Core MVC. | [Repository](https://github.com/shanto137644/NexusWork) |
-| **MOVIN Transportation** | System design report for fleet management, driver records, trip operations and expenses. | [Case study](https://shanto137644.github.io/md-monjurul-islam-portfolio/#projects) |
-| **Bangla Lemmatization** | Undergraduate research into part-of-speech-aware, confidence-weighted transformer approaches to Bangla lemmatization. | [Research overview](https://shanto137644.github.io/md-monjurul-islam-portfolio/#projects) |
-| **Engineering in Motion** | Interactive developer portfolio with project exploration, a terminal and a warehouse workflow simulator. | [Live website](https://shanto137644.github.io/md-monjurul-islam-portfolio/) · [Code](https://github.com/shanto137644/md-monjurul-islam-portfolio) |
-| **Python Practice** | Practical exercises and object-oriented programming concepts. | [Repository](https://github.com/shanto137644/Python-Practice) |
+| **Dunder Mifflin WMS** <br> ![TEAM PROJECT](https://img.shields.io/badge/TEAM_PROJECT-2563EB?style=flat-square) | Team project covering warehouse inventory, order approval, procurement, shipping and role-based access. | [Team repository](https://github.com/Nabil-Siddiqui/dunder_mifflin_wms) |
+| **NexusWork** <br> ![APPLICATION](https://img.shields.io/badge/APPLICATION-7C3AED?style=flat-square) | Employee management system with staff records, task tracking, payroll and role-aware dashboards using ASP.NET Core MVC. | [Repository](https://github.com/shanto137644/NexusWork) |
+| **MOVIN Transportation** <br> ![SYSTEM DESIGN](https://img.shields.io/badge/SYSTEM_DESIGN-0D9488?style=flat-square) | System design report for fleet management, driver records, trip operations and expenses. | [Case study](https://shanto137644.github.io/md-monjurul-islam-portfolio/#projects) |
+| **Bangla Lemmatization** <br> ![NLP RESEARCH](https://img.shields.io/badge/NLP_RESEARCH-B45309?style=flat-square) | Undergraduate research into part-of-speech-aware, confidence-weighted transformer approaches to Bangla lemmatization. | [Research overview](https://shanto137644.github.io/md-monjurul-islam-portfolio/#projects) |
+| **Engineering in Motion** <br> ![INTERACTIVE WEB](https://img.shields.io/badge/INTERACTIVE_WEB-BE185D?style=flat-square) | Interactive developer portfolio with project exploration, a terminal and a warehouse workflow simulator. | [Live website](https://shanto137644.github.io/md-monjurul-islam-portfolio/) · [Code](https://github.com/shanto137644/md-monjurul-islam-portfolio) |
+| **Python Practice** <br> ![PROGRAMMING](https://img.shields.io/badge/PROGRAMMING-0369A1?style=flat-square) | Practical exercises and object-oriented programming concepts. | [Repository](https://github.com/shanto137644/Python-Practice) |
 
 <details>
 <summary><strong>Explore the interactive engineering experience</strong></summary>
@@ -54,15 +56,15 @@ My portfolio includes a warehouse order simulator that demonstrates the relation
 
 ## Technical toolbox
 
-**Primary focus**
+**Backend & core development**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Additional project and coursework experience**
+**Languages, web & supporting technologies**
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -89,15 +91,15 @@ October 2026 – Present
 
 My undergraduate research explores transformer-based approaches for converting inflected Bangla words into their base forms, with attention to part-of-speech information, dataset preparation and confidence-weighted learning.
 
-`Bangla NLP` · `ByT5` · `mT5` · `Dataset Analysis`
+![Bangla NLP](https://img.shields.io/badge/Bangla-NLP-7C3AED?style=flat-square) ![ByT5](https://img.shields.io/badge/Model-ByT5-2563EB?style=flat-square) ![mT5](https://img.shields.io/badge/Model-mT5-0D9488?style=flat-square) ![Dataset analysis](https://img.shields.io/badge/Focus-Dataset_Analysis-B45309?style=flat-square)
 
 ## GitHub activity
 
 <div align="center">
 
-<a href="https://github.com/shanto137644"><img alt="GitHub followers" src="https://img.shields.io/github/followers/shanto137644?style=flat-square&logo=github&label=Followers&labelColor=141D27&color=62E6B5"></a>
-<a href="https://github.com/shanto137644?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/shanto137644?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&logo=github&label=Stars&labelColor=141D27&color=62E6B5"></a>
-<a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/commits/main"><img alt="Latest portfolio commit" src="https://img.shields.io/github/last-commit/shanto137644/md-monjurul-islam-portfolio?style=flat-square&logo=github&label=Portfolio%20updated&labelColor=141D27&color=62E6B5"></a>
+<a href="https://github.com/shanto137644"><img alt="GitHub followers" src="https://img.shields.io/github/followers/shanto137644?style=flat-square&logo=github&label=Followers&labelColor=172554&color=2563EB"></a>
+<a href="https://github.com/shanto137644?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/shanto137644?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&logo=github&label=Stars&labelColor=312E81&color=7C3AED"></a>
+<a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/commits/main"><img alt="Latest portfolio commit" src="https://img.shields.io/github/last-commit/shanto137644/md-monjurul-islam-portfolio?style=flat-square&logo=github&label=Portfolio%20updated&labelColor=134E4A&color=0D9488"></a>
 <a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/actions"><img alt="Portfolio deployment status" src="https://github.com/shanto137644/md-monjurul-islam-portfolio/actions/workflows/deploy.yml/badge.svg"></a>
 
 [Browse all repositories](https://github.com/shanto137644?tab=repositories)
