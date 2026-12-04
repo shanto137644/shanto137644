@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shanto137644/md-monjurul-islam-portfolio/main/assets/profile-banner.svg" alt="Md Monjurul Islam Shanto — Software Developer" width="100%">
+  <img src="https://raw.githubusercontent.com/shanto137644/shanto137644/main/assets/profile-banner.svg" alt="Md Monjurul Islam Shanto — Software Developer" width="100%">
 
   <h1>Hi, I'm Md Monjurul Islam Shanto 👋</h1>
   <h3>Software Developer | BCSE, IUBAT | Dhaka, Bangladesh</h3>
